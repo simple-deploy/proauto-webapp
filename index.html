@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ProAuto Workshop — Car Repairs Sydney, Australia</title>
+  <link href="https://fonts.googleapis.com/css2?family=Russo+One&family=DM+Sans:wght@300;400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- ══════ NAV ══════ -->
+  <nav id="nav">
+    <span class="logo" onclick="go('home')">Pro<span>Auto</span></span>
+    <ul class="nav-links" id="navLinks">
+      <li><a onclick="go('home')" data-p="home" class="active">Home</a></li>
+      <li><a onclick="go('services')" data-p="services">Services</a></li>
+      <li><a onclick="go('why')" data-p="why">Why Us</a></li>
+      <li><a onclick="go('booking')" data-p="booking" class="nav-book">Book Appointment</a></li>
+    </ul>
+    <div class="ham" onclick="toggleNav()"><span></span><span></span><span></span></div>
+  </nav>
+
+
+  <!-- ══════════════════════════════
+     PAGE: HOME
+══════════════════════════════ -->
+  <div class="page on" id="page-home">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-grid"></div>
+      <div class="hero-glow"></div>
+      <div class="hero-badge">
+        <div class="hb-num">15+</div>
+        <div class="hb-txt">Years in Business</div>
+      </div>
+      <div class="hero-content">
+        <div class="hero-eyebrow">🇦🇺 Sydney's Premier Car Workshop</div>
+        <h1 class="h1 hero-title">Your Car<br>Deserves<br><span class="accent">The Best.</span></h1>
+        <p class="hero-sub">Full-service car repairs, spray painting, oil changes and everything in between — done
+          right, done fast, at our workshop in Parramatta, NSW.</p>
+        <div class="hero-actions">
+          <button class="btn-red" onclick="go('booking')">⚡ Book Appointment</button>
+          <button class="btn-ghost" onclick="go('services')">View Services →</button>
+        </div>
+        <div class="hero-strip">
+          <div class="hs-item"><span class="hs-icon">📍</span>
+            <div class="hs-label"><strong>Parramatta, NSW</strong>Walk-in & Appointments</div>
+          </div>
+          <div class="hs-item"><span class="hs-icon">⭐</span>
+            <div class="hs-label"><strong>4.9 Google Rating</strong>2,400+ Reviews</div>
+          </div>
+          <div class="hs-item"><span class="hs-icon">🔧</span>
+            <div class="hs-label"><strong>All Makes & Models</strong>Euro, Japanese, Aussie</div>
+          </div>
+          <div class="hs-item"><span class="hs-icon">✅</span>
+            <div class="hs-label"><strong>Licensed Mechanics</strong>Cert III Automotive</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee">
+      <div class="mq-inner">
+        <span class="mq-item">Engine Repairs</span><span class="mq-item">Panel Beating</span><span class="mq-item">Spray
+          Painting</span><span class="mq-item">Oil & Filter Change</span><span class="mq-item">Brake Service</span><span
+          class="mq-item">Transmission</span><span class="mq-item">Suspension</span><span class="mq-item">Log Book
+          Service</span><span class="mq-item">Diagnostics</span><span class="mq-item">Tyres & Alignment</span>
+        <span class="mq-item">Engine Repairs</span><span class="mq-item">Panel Beating</span><span class="mq-item">Spray
+          Painting</span><span class="mq-item">Oil & Filter Change</span><span class="mq-item">Brake Service</span><span
+          class="mq-item">Transmission</span><span class="mq-item">Suspension</span><span class="mq-item">Log Book
+          Service</span><span class="mq-item">Diagnostics</span><span class="mq-item">Tyres & Alignment</span>
+      </div>
+    </div>
+
+    <!-- SERVICES PREVIEW -->
+    <section class="home-svcs">
+      <div class="tag">What We Do</div>
+      <h2 class="h2">All Types of <span class="accent">Car Repairs</span></h2>
+      <div class="rule"></div>
+      <div class="svc-grid">
+        <div class="svc-tile"><span class="svc-tile-icon">🔩</span>
+          <div class="svc-tile-name">Engine & Mechanical</div>
+          <div class="svc-tile-desc">Full engine rebuilds, head gaskets, timing belts, diagnostics and tune-ups for all
+            makes.</div>
+          <div class="svc-bg-num">01</div>
+        </div>
+        <div class="svc-tile"><span class="svc-tile-icon">🎨</span>
+          <div class="svc-tile-name">Panel Beating & Paint</div>
+          <div class="svc-tile-desc">Dent removal, panel replacement, colour-matching spray paint and full respray
+            services.</div>
+          <div class="svc-bg-num">02</div>
+        </div>
+        <div class="svc-tile"><span class="svc-tile-icon">🛢️</span>
+          <div class="svc-tile-name">Oil & Filter Service</div>
+          <div class="svc-tile-desc">Quick oil changes with premium synthetic or mineral oil. Filter, fluids and top-up
+            included.</div>
+          <div class="svc-bg-num">03</div>
+        </div>
+        <div class="svc-tile"><span class="svc-tile-icon">🛑</span>
+          <div class="svc-tile-name">Brakes & Suspension</div>
+          <div class="svc-tile-desc">Brake pads, rotors, calipers, shock absorbers, struts and wheel alignment.</div>
+          <div class="svc-bg-num">04</div>
+        </div>
+        <div class="svc-tile"><span class="svc-tile-icon">⚙️</span>
+          <div class="svc-tile-name">Transmission & Gearbox</div>
+          <div class="svc-tile-desc">Auto and manual gearbox repairs, clutch replacement, differential and transfer case
+            work.</div>
+          <div class="svc-bg-num">05</div>
+        </div>
+        <div class="svc-tile"><span class="svc-tile-icon">🔍</span>
+          <div class="svc-tile-name">Log Book & Diagnostics</div>
+          <div class="svc-tile-desc">Manufacturer-approved log book servicing and OBD2 computer diagnostics with full
+            report.</div>
+          <div class="svc-bg-num">06</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY STRIP -->
+    <section class="why-strip">
+      <div>
+        <div class="tag">Why Choose Us</div>
+        <h2 class="h2">Built on <span class="accent">Reputation</span></h2>
+        <div class="rule"></div>
+        <div class="why-points">
+          <div class="wp">
+            <div class="wp-dot"></div>
+            <div>
+              <div class="wp-title">Qualified Mechanics — Always</div>
+              <div class="wp-text">Every job is handled by a Cert III licensed mechanic. No apprentices working
+                unsupervised.</div>
+            </div>
+          </div>
+          <div class="wp">
+            <div class="wp-dot"></div>
+            <div>
+              <div class="wp-title">Quote Before We Start</div>
+              <div class="wp-text">We inspect your vehicle and give you a written quote before touching anything. Zero
+                surprises.</div>
+            </div>
+          </div>
+          <div class="wp">
+            <div class="wp-dot"></div>
+            <div>
+              <div class="wp-title">All Makes & Models</div>
+              <div class="wp-text">Japanese, European, American, Korean — we work on every car on Australian roads.
+              </div>
+            </div>
+          </div>
+          <div class="wp">
+            <div class="wp-dot"></div>
+            <div>
+              <div class="wp-title">12-Month Warranty on All Work</div>
+              <div class="wp-text">Every repair is backed by a 12-month / 20,000 km warranty on parts and labour.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="address-card">
+        <div class="ac-label">Visit Our Workshop</div>
+        <div class="ac-name">ProAuto Workshop</div>
+        <div class="ac-row"><span class="ac-row-icon">📍</span><span>14 Woodville Road<br>Parramatta, NSW 2150</span>
+        </div>
+        <div class="ac-row"><span class="ac-row-icon">📞</span><span>(02) 8845 3920</span></div>
+        <div class="ac-row"><span class="ac-row-icon">📧</span><span>hello@proauto.com.au</span></div>
+        <div style="margin-top:1.2rem">
+          <div class="ac-label">Opening Hours</div>
+          <div class="hours-grid">
+            <div class="day">Mon – Fri</div>
+            <div class="time">7:30am – 5:30pm</div>
+            <div class="day">Saturday</div>
+            <div class="time">8:00am – 2:00pm</div>
+            <div class="day">Sunday</div>
+            <div class="time" style="color:var(--grey)">Closed</div>
+          </div>
+        </div>
+        <a class="map-btn" href="https://maps.google.com" target="_blank">📌 View on Google Maps →</a>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="reviews-sec">
+      <div class="tag">Google Reviews</div>
+      <h2 class="h2">What Our <span class="accent">Customers Say</span></h2>
+      <div class="rule"></div>
+      <div class="rev-grid">
+        <div class="rev">
+          <div class="rev-stars">★★★★★</div>
+          <p class="rev-quote">"Brought my Subaru WRX in for a full service and brake job. The team were upfront about
+            costs, finished on time and the car drives like new. Best workshop in Parramatta by a mile."</p>
+          <div class="rev-author">
+            <div class="rev-av">MT</div>
+            <div>
+              <div class="rev-name">Marcus T.</div>
+              <div class="rev-car">Subaru WRX · Parramatta</div>
+            </div>
+          </div>
+        </div>
+        <div class="rev">
+          <div class="rev-stars">★★★★★</div>
+          <p class="rev-quote">"Had a bad rattle and was dreading the bill. They diagnosed it in 30 minutes — loose heat
+            shield. Fixed it same day for $60. Honest, fast and friendly. Won't go anywhere else."</p>
+          <div class="rev-author">
+            <div class="rev-av">CL</div>
+            <div>
+              <div class="rev-name">Claire L.</div>
+              <div class="rev-car">Toyota Camry · Westmead</div>
+            </div>
+          </div>
+        </div>
+        <div class="rev">
+          <div class="rev-stars">★★★★★</div>
+          <p class="rev-quote">"Full panel respray on my Commodore after a hail event. The colour match is perfect —
+            you'd never know it was repainted. Took photos before and after, absolutely stoked."</p>
+          <div class="rev-author">
+            <div class="rev-av">BB</div>
+            <div>
+              <div class="rev-name">Brad B.</div>
+              <div class="rev-car">Holden Commodore · Blacktown</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <div class="cta-band">
+      <div>
+        <div class="cta-band-h">Ready to Book Your Car In?</div>
+        <div class="cta-band-s">Drop it off or book ahead — we'll get it sorted fast. Walk-ins welcome Mon–Fri.</div>
+      </div>
+      <button class="btn-white" onclick="go('booking')">Book Online Now →</button>
+    </div>
+
+  </div><!-- /home -->
+
+
+  <!-- ══════════════════════════════
+     PAGE: SERVICES
+══════════════════════════════ -->
+  <div class="page" id="page-services">
+
+    <div class="pg-hero">
+      <div class="pg-hero-glow"></div>
+      <div class="tag">Our Services</div>
+      <h1 class="h1">Everything Your<br>Car <span class="accent">Needs.</span></h1>
+      <div class="rule"></div>
+      <p class="body-text">We handle every type of car repair and maintenance at our Parramatta workshop — from a simple
+        oil change to a full engine rebuild or complete respray. All makes and models welcome.</p>
+    </div>
+
+    <section class="full-svcs">
+
+      <div style="background:var(--line);display:grid;gap:1px;margin-bottom:1px">
+        <div class="fsvc">
+          <div class="fsvc-icon-wrap">🔩</div>
+          <div>
+            <div class="fsvc-name">Engine & Mechanical Repairs</div>
+            <div class="fsvc-desc">From routine tune-ups to full engine rebuilds, our mechanics diagnose and repair any
+              engine issue. We use quality parts sourced locally and provide a full written report after every job.
+            </div>
+            <div class="fsvc-tags"><span class="ftag">Engine Rebuilds</span><span class="ftag">Head Gaskets</span><span
+                class="ftag">Timing Belts</span><span class="ftag">Tune-Ups</span><span class="ftag">Cooling
+                System</span><span class="ftag">Fuel System</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="fsvc-block">
+        <div class="fsvc">
+          <div class="fsvc-icon-wrap">🎨</div>
+          <div>
+            <div class="fsvc-name">Panel Beating</div>
+            <div class="fsvc-desc">Accident damage, dents, creases and rust — our panel beaters restore your car's body
+              to factory standard using professional equipment and techniques.</div>
+            <div class="fsvc-tags"><span class="ftag">Dent Repair</span><span class="ftag">Panel Replacement</span><span
+                class="ftag">Rust Repair</span><span class="ftag">Hail Damage</span></div>
+          </div>
+        </div>
+        <div class="fsvc">
+          <div class="fsvc-icon-wrap">🖌️</div>
+          <div>
+            <div class="fsvc-name">Spray Painting</div>
+            <div class="fsvc-desc">Precision colour-matching spray paint, full resprays and touch-up work. We use
+              waterborne paints in our spray booth for a factory-quality, durable finish every time.</div>
+            <div class="fsvc-tags"><span class="ftag">Full Respray</span><span class="ftag">Colour Match</span><span
+                class="ftag">Touch-Up</span><span class="ftag">Clear Coat</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="fsvc-block">
+        <div class="fsvc">
+          <div class="fsvc-icon-wrap">🛢️</div>
+          <div>
+            <div class="fsvc-name">Oil & Filter Service</div>
+            <div class="fsvc-desc">Fast, thorough oil changes using the correct grade of synthetic or mineral oil for
+              your vehicle. Includes filter replacement, fluid top-ups and 30-point safety inspection.</div>
+            <div class="fsvc-tags"><span class="ftag">Synthetic Oil</span><span class="ftag">Mineral Oil</span><span
+                class="ftag">Filter Swap</span><span class="ftag">Fluid Check</span><span class="ftag">30-Point
+                Check</span></div>
+          </div>
+        </div>
+        <div class="fsvc">
+          <div class="fsvc-icon-wrap">📋</div>
+          <div>
+            <div class="fsvc-name">Log Book Servicing</div>
+            <div class="fsvc-desc">Manufacturer-approved log book servicing that keeps your new car warranty valid — at
+              a fraction of dealership prices. We stamp your log book and use genuine or OEM-spec parts.</div>
+            <div class="fsvc-tags"><span class="ftag">All Brands</span><span class="ftag">Warranty Valid</span><span
+                class="ftag">OEM Parts</span><span class="ftag">Log Book Stamp</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="fsvc-block">
+        <div class="fsvc">
+          <div class="fsvc-icon-wrap">🛑</div>
+          <div>
+            <div class="fsvc-name">Brakes</div>
+            <div class="fsvc-desc">Squeaking, pulsing or a spongy pedal? We inspect and replace pads, rotors, calipers
+              and brake lines. Safety-critical work done with zero shortcuts.</div>
+            <div class="fsvc-tags"><span class="ftag">Brake Pads</span><span class="ftag">Rotors</span><span
+                class="ftag">Calipers</span><span class="ftag">Brake Lines</span><span class="ftag">Handbrake</span>
+            </div>
+          </div>
+        </div>
+        <div class="fsvc">
+          <div class="fsvc-icon-wrap">🚗</div>
+          <div>
+            <div class="fsvc-name">Suspension & Steering</div>
+            <div class="fsvc-desc">Worn shocks, bouncy ride, pulling to one side? We diagnose and repair the full
+              suspension and steering system, including wheel alignment and balancing.</div>
+            <div class="fsvc-tags"><span class="ftag">Shock Absorbers</span><span class="ftag">Struts</span><span
+                class="ftag">Wheel Alignment</span><span class="ftag">Ball Joints</span><span class="ftag">Tie
+                Rods</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="fsvc-block">
+        <div class="fsvc">
+          <div class="fsvc-icon-wrap">⚙️</div>
+          <div>
+            <div class="fsvc-name">Transmission & Gearbox</div>
+            <div class="fsvc-desc">Auto and manual gearbox repairs, fluid services, clutch replacement and transfer case
+              work. We rebuild or replace — your choice, honest advice included.</div>
+            <div class="fsvc-tags"><span class="ftag">Auto Gearbox</span><span class="ftag">Manual Gearbox</span><span
+                class="ftag">Clutch</span><span class="ftag">Diff</span><span class="ftag">Transfer Case</span></div>
+          </div>
+        </div>
+        <div class="fsvc">
+          <div class="fsvc-icon-wrap">🔌</div>
+          <div>
+            <div class="fsvc-name">Auto Electrical & Diagnostics</div>
+            <div class="fsvc-desc">Check engine light? Electrical fault? We use the latest OBD2 scanners and
+              oscilloscopes to pinpoint issues fast — no guesswork, no unnecessary parts.</div>
+            <div class="fsvc-tags"><span class="ftag">OBD2 Scan</span><span class="ftag">Alternator</span><span
+                class="ftag">Starter Motor</span><span class="ftag">Wiring</span><span class="ftag">Battery</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="fsvc-block">
+        <div class="fsvc">
+          <div class="fsvc-icon-wrap">🌡️</div>
+          <div>
+            <div class="fsvc-name">Cooling System & Radiator</div>
+            <div class="fsvc-desc">Overheating, coolant leaks and radiator failures repaired and pressure-tested.
+              Includes thermostat, water pump, hoses and radiator flush.</div>
+            <div class="fsvc-tags"><span class="ftag">Radiator Repair</span><span class="ftag">Water Pump</span><span
+                class="ftag">Thermostat</span><span class="ftag">Coolant Flush</span></div>
+          </div>
+        </div>
+        <div class="fsvc">
+          <div class="fsvc-icon-wrap">🔧</div>
+          <div>
+            <div class="fsvc-name">Tyres & Wheel Balancing</div>
+            <div class="fsvc-desc">Supply and fit all major brands, rotation, balancing and nitrogen inflation. We'll
+              advise on the right tyre for your car and driving style — no upsell, just honest advice.</div>
+            <div class="fsvc-tags"><span class="ftag">All Brands</span><span class="ftag">Balancing</span><span
+                class="ftag">Rotation</span><span class="ftag">Nitrogen Fill</span><span class="ftag">Run-Flats</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <div class="price-banner">
+      <div class="price-banner-icon">💬</div>
+      <div>
+        <div class="price-banner-title">Free Inspection & Written Quote</div>
+        <div class="price-banner-text">Drop your car in and our mechanics will inspect it at no charge. You'll receive a
+          written quote before any work begins — no hidden fees, no nasty surprises. We won't start until you say yes.
+        </div>
+      </div>
+      <button class="btn-red" onclick="go('booking')">Book a Free Inspection</button>
+    </div>
+
+  </div><!-- /services -->
+
+
+  <!-- ══════════════════════════════
+     PAGE: WHY US
+══════════════════════════════ -->
+  <div class="page" id="page-why">
+
+    <div class="pg-hero">
+      <div class="pg-hero-glow"></div>
+      <div class="tag">Why Choose ProAuto</div>
+      <h1 class="h1">Trusted by <span class="accent">Thousands</span><br>of Drivers.</h1>
+      <div class="rule"></div>
+      <p class="body-text">We've been fixing cars in Western Sydney since 2009. Here's what makes ProAuto Workshop the
+        most trusted workshop in the Parramatta area — in plain English, no fluff.</p>
+    </div>
+
+    <section class="why-page-body">
+      <div>
+        <div class="tag">Our Standards</div>
+        <h2 class="h2">Why We're <span class="accent">Different</span></h2>
+        <div class="rule"></div>
+        <div class="reasons">
+          <div class="reason">
+            <div class="reason-num">01</div>
+            <div>
+              <div class="reason-title">Licensed Mechanics on Every Job</div>
+              <div class="reason-text">Every person who works on your car holds a Certificate III or higher in
+                Automotive Technology. We don't put unqualified staff on customer vehicles — ever. Your safety depends
+                on skill, not luck.</div>
+            </div>
+          </div>
+          <div class="reason">
+            <div class="reason-num">02</div>
+            <div>
+              <div class="reason-title">Transparent Pricing — Written Quotes</div>
+              <div class="reason-text">We inspect your vehicle first, then provide a written quote with a breakdown of
+                parts and labour. You approve it before we lift a spanner. There are no surprise additions when you come
+                to pick up.</div>
+            </div>
+          </div>
+          <div class="reason">
+            <div class="reason-num">03</div>
+            <div>
+              <div class="reason-title">We Work on All Makes & Models</div>
+              <div class="reason-text">Toyota, BMW, Ford, Mercedes, Subaru, Holden, Honda, Kia — we service and repair
+                every car on Australian roads. European vehicles are no problem; we carry specialist diagnostic
+                equipment.</div>
+            </div>
+          </div>
+          <div class="reason">
+            <div class="reason-num">04</div>
+            <div>
+              <div class="reason-title">12-Month / 20,000km Warranty</div>
+              <div class="reason-text">All repairs are backed by our 12-month or 20,000km workmanship and parts
+                warranty. If something we fixed fails within that period, bring it back and we'll sort it at no cost.
+              </div>
+            </div>
+          </div>
+          <div class="reason">
+            <div class="reason-num">05</div>
+            <div>
+              <div class="reason-title">Quality Parts — No Cheap Substitutes</div>
+              <div class="reason-text">We use genuine OEM parts or quality aftermarket equivalents — never the cheapest
+                thing we can find online. We'd rather charge honestly than have you return with a problem in six months.
+              </div>
+            </div>
+          </div>
+          <div class="reason">
+            <div class="reason-num">06</div>
+            <div>
+              <div class="reason-title">Ready When We Say It's Ready</div>
+              <div class="reason-text">We give you a realistic timeframe and stick to it. If something changes, you'll
+                hear from us before the original pickup time — not when you arrive to collect your car.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="why-aside">
+        <div class="score-card">
+          <div class="score-big">4.9</div>
+          <div class="score-stars">★★★★★</div>
+          <div class="score-sub">2,400+ Google Reviews</div>
+          <div class="score-divide"></div>
+          <div class="certs">
+            <span class="cert">Cert III Automotive</span>
+            <span class="cert">MTA NSW Member</span>
+            <span class="cert">VACC Member</span>
+            <span class="cert">$10M Public Liability</span>
+            <span class="cert">Log Book Approved</span>
+            <span class="cert">Est. 2009</span>
+          </div>
+        </div>
+        <div class="workshop-location-card">
+          <div class="wlc-title">📍 Find Our Workshop</div>
+          <div class="wlc-rows">
+            <div class="wlc-row"><span class="wlc-row-icon">🏭</span><span><strong
+                  style="color:var(--white);font-weight:500">ProAuto Workshop</strong>14 Woodville Road, Parramatta NSW
+                2150</span></div>
+            <div class="wlc-row"><span class="wlc-row-icon">🕐</span><span>Mon–Fri: 7:30am – 5:30pm<br>Saturday: 8:00am
+                – 2:00pm<br>Sunday: Closed</span></div>
+            <div class="wlc-row"><span class="wlc-row-icon">📞</span><span>(02) 8845 3920</span></div>
+            <div class="wlc-row"><span class="wlc-row-icon">🅿️</span><span>Free customer parking on-site. Corner of
+                Woodville Rd & Station St.</span></div>
+          </div>
+          <a href="https://maps.google.com" target="_blank" class="map-btn">📌 Get Directions →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team -->
+    <section class="team-sec">
+      <div class="tag">Meet the Team</div>
+      <h2 class="h2">The <span class="accent">Mechanics</span> Behind the Work</h2>
+      <div class="rule"></div>
+      <div class="mechanic-grid">
+        <div class="mech-card">
+          <div class="mech-av">👨‍🔧</div>
+          <div class="mech-name">Steve Nguyen</div>
+          <div class="mech-role">Workshop Manager</div>
+          <div class="mech-yrs">24 yrs experience · Cert III Automotive</div>
+        </div>
+        <div class="mech-card">
+          <div class="mech-av">👩‍🔧</div>
+          <div class="mech-name">Jess Carlisle</div>
+          <div class="mech-role">Head Mechanic</div>
+          <div class="mech-yrs">16 yrs experience · Euro Specialist</div>
+        </div>
+        <div class="mech-card">
+          <div class="mech-av">👨‍🔧</div>
+          <div class="mech-name">Dale Morrison</div>
+          <div class="mech-role">Panel Beater & Painter</div>
+          <div class="mech-yrs">19 yrs experience · TAFE Qualified</div>
+        </div>
+        <div class="mech-card">
+          <div class="mech-av">👨‍🔧</div>
+          <div class="mech-name">Kevin Park</div>
+          <div class="mech-role">Auto Electrician</div>
+          <div class="mech-yrs">12 yrs experience · Diagnostics Expert</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="cta-band">
+      <div>
+        <div class="cta-band-h">Come See For Yourself.</div>
+        <div class="cta-band-s">Book your car in today — or just drive in. We're at 14 Woodville Rd, Parramatta.</div>
+      </div>
+      <button class="btn-white" onclick="go('booking')">Book an Appointment →</button>
+    </div>
+
+  </div><!-- /why -->
+
+
+  <!-- ══════════════════════════════
+     PAGE: BOOKING
+══════════════════════════════ -->
+  <div class="page" id="page-booking">
+
+    <div class="pg-hero">
+      <div class="pg-hero-glow"></div>
+      <div class="tag">Book Online</div>
+      <h1 class="h1">Book Your <span class="accent">Appointment</span></h1>
+      <div class="rule"></div>
+      <p class="body-text">Fill out the form below and we'll confirm your booking within the hour. Prefer to call? Ring
+        us on <strong style="color:var(--white)">(02) 8845 3920</strong> — Mon–Sat, 7:30am onwards.</p>
+    </div>
+
+    <div class="booking-layout">
+
+      <!-- FORM -->
+      <div class="form-card">
+
+        <div class="fsec-title">👤 Your Details</div>
+        <div class="f2">
+          <div class="field"><label>First Name *</label><input type="text" id="fn" placeholder="e.g. James"></div>
+          <div class="field"><label>Last Name *</label><input type="text" id="ln" placeholder="e.g. Wilson"></div>
+          <div class="field"><label>Phone Number *</label><input type="tel" id="ph" placeholder="04XX XXX XXX"></div>
+          <div class="field"><label>Email Address *</label><input type="email" id="em" placeholder="james@email.com">
+          </div>
+        </div>
+
+        <div class="fsec-title">🚗 Your Vehicle</div>
+        <div class="f2">
+          <div class="field"><label>Make *</label><input type="text" id="vmake" placeholder="e.g. Toyota"></div>
+          <div class="field"><label>Model *</label><input type="text" id="vmodel" placeholder="e.g. Camry"></div>
+          <div class="field"><label>Year *</label>
+            <select id="vyear">
+              <option value="">Select Year</option>
+              <script>for (let y = 2025; y >= 1990; y--) { document.write(`<option>${y}</option>`) }</script>
+            </select>
+          </div>
+          <div class="field"><label>Colour</label><input type="text" id="vcolour" placeholder="e.g. White"></div>
+        </div>
+        <div class="f2">
+          <div class="field"><label>Rego / Plate *</label><input type="text" id="vreg" placeholder="e.g. ABC123"
+              style="text-transform:uppercase"></div>
+          <div class="field"><label>Approx. Odometer (km)</label><input type="number" id="vodo"
+              placeholder="e.g. 85000"></div>
+        </div>
+
+        <div class="fsec-title">🔧 Service Required</div>
+        <div class="f1">
+          <div class="field"><label>Type of Service *</label>
+            <select id="svc">
+              <option value="">Select a Service</option>
+              <option>Oil & Filter Change</option>
+              <option>Log Book Service</option>
+              <option>Engine Repair / Rebuild</option>
+              <option>Brakes (Pads / Rotors)</option>
+              <option>Suspension / Steering</option>
+              <option>Transmission / Gearbox</option>
+              <option>Panel Beating</option>
+              <option>Spray Painting / Respray</option>
+              <option>Auto Electrical / Diagnostics</option>
+              <option>Cooling System / Radiator</option>
+              <option>Tyres & Wheel Balancing</option>
+              <option>Timing Belt / Chain</option>
+              <option>Clutch Replacement</option>
+              <option>General Inspection / Quote</option>
+              <option>Other — describe below</option>
+            </select>
+          </div>
+          <div class="field"><label>Describe the Problem *</label><textarea id="desc" rows="4"
+              placeholder="Tell us what's happening — noises, warning lights, how long it's been happening, anything that helps..."></textarea>
+          </div>
+        </div>
+
+        <div class="fsec-title">📅 Preferred Date</div>
+        <div class="date-row" id="dateRow"></div>
+
+        <div class="fsec-title">🕐 Preferred Drop-off Time</div>
+        <div class="time-row">
+          <div class="tpill" onclick="pickTime(this)">7:30 AM</div>
+          <div class="tpill" onclick="pickTime(this)">8:00 AM</div>
+          <div class="tpill" onclick="pickTime(this)">8:30 AM</div>
+          <div class="tpill" onclick="pickTime(this)">9:00 AM</div>
+          <div class="tpill" onclick="pickTime(this)">9:30 AM</div>
+          <div class="tpill" onclick="pickTime(this)">10:00 AM</div>
+          <div class="tpill" onclick="pickTime(this)">10:30 AM</div>
+          <div class="tpill" onclick="pickTime(this)">11:00 AM</div>
+          <div class="tpill" onclick="pickTime(this)">1:00 PM</div>
+          <div class="tpill" onclick="pickTime(this)">1:30 PM</div>
+          <div class="tpill" onclick="pickTime(this)">2:00 PM</div>
+          <div class="tpill" onclick="pickTime(this)">3:00 PM</div>
+        </div>
+
+        <div class="fsec-title">📝 Additional Info</div>
+        <div class="f2">
+          <div class="field"><label>How Did You Hear About Us?</label>
+            <select id="ref">
+              <option value="">Select...</option>
+              <option>Google Search</option>
+              <option>Google Maps</option>
+              <option>Facebook</option>
+              <option>Word of Mouth</option>
+              <option>Drove Past</option>
+              <option>Returning Customer</option>
+            </select>
+          </div>
+          <div class="field"><label>Any Special Requests?</label><input type="text" id="extra"
+              placeholder="e.g. need car back same day"></div>
+        </div>
+
+        <div class="tc-row">
+          <input type="checkbox" id="tc">
+          <label for="tc">I agree to ProAuto Workshop's <a href="#">Terms & Conditions</a> and <a href="#">Privacy
+              Policy</a>. I understand this is a booking request and will be confirmed by phone or email.</label>
+        </div>
+
+        <div class="submit-area">
+          <button class="submit-btn" onclick="submitForm()">⚡ Confirm Booking Request</button>
+          <div class="submit-micro">🔒 Secure form — your details are never shared with third parties.</div>
+        </div>
+
+        <div class="success" id="successBox">
+          <div class="success-icon">✅</div>
+          <div class="success-title">Booking Request Received!</div>
+          <div class="success-body">Thanks! We've received your booking request and will call you within the hour to
+            confirm your appointment. Check your email for a copy of your request.<br><br>Can't wait? Call us on <strong
+              style="color:var(--white)">(02) 8845 3920</strong></div>
+        </div>
+
+      </div><!-- /form-card -->
+
+      <!-- SIDEBAR -->
+      <div class="bk-sidebar">
+
+        <div class="phone-card">
+          <div class="phone-label">Prefer to call?</div>
+          <div class="phone-num">(02) 8845 3920</div>
+          <div class="phone-hours">Mon–Fri 7:30am–5:30pm · Sat 8am–2pm</div>
+        </div>
+
+        <div class="bk-card">
+          <div class="bk-card-title">What Happens Next</div>
+          <div class="bk-list">
+            <div class="bk-item"><span class="bk-item-icon">1️⃣</span>
+              <div><strong>Instant Email</strong>You'll get a copy of your request immediately.</div>
+            </div>
+            <div class="bk-item"><span class="bk-item-icon">2️⃣</span>
+              <div><strong>We Call to Confirm</strong>Our team will ring you within 1 hour to lock in your time.</div>
+            </div>
+            <div class="bk-item"><span class="bk-item-icon">3️⃣</span>
+              <div><strong>Drop Off Your Car</strong>Bring it to 14 Woodville Rd, Parramatta at your booked time.</div>
+            </div>
+            <div class="bk-item"><span class="bk-item-icon">4️⃣</span>
+              <div><strong>We Inspect & Quote</strong>Free written quote before any work starts. You approve it.</div>
+            </div>
+            <div class="bk-item"><span class="bk-item-icon">5️⃣</span>
+              <div><strong>Pick Up Your Car</strong>We'll call when it's ready. Pay on collection — cash, card, tap.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bk-card">
+          <div class="bk-card-title">📍 Workshop Address</div>
+          <div class="bk-list">
+            <div class="bk-item"><span class="bk-item-icon">🏭</span>
+              <div><strong>ProAuto Workshop</strong>14 Woodville Road<br>Parramatta NSW 2150</div>
+            </div>
+            <div class="bk-item"><span class="bk-item-icon">🕐</span>
+              <div><strong>Hours</strong>Mon–Fri: 7:30am – 5:30pm<br>Sat: 8:00am – 2:00pm</div>
+            </div>
+            <div class="bk-item"><span class="bk-item-icon">🅿️</span>
+              <div><strong>Free Parking On-Site</strong>Corner of Woodville Rd & Station St.</div>
+            </div>
+          </div>
+          <a href="https://maps.google.com" target="_blank" class="map-btn" style="margin-top:1.2rem;font-size:.8rem">📌
+            Get Directions →</a>
+        </div>
+
+      </div>
+
+    </div><!-- /booking-layout -->
+
+  </div><!-- /booking -->
+
+
+  <!-- ══════ FOOTER ══════ -->
+  <footer>
+    <div>
+      <span class="footer-logo">Pro<span>Auto</span></span>
+      <p>Sydney's trusted car workshop since 2009. All makes, all models — done right, every time. Visit us at
+        Parramatta, NSW.</p>
+    </div>
+    <div class="fc">
+      <h4>Navigate</h4>
+      <ul>
+        <li><a onclick="go('home')">Home</a></li>
+        <li><a onclick="go('services')">Services</a></li>
+        <li><a onclick="go('why')">Why Us</a></li>
+        <li><a onclick="go('booking')">Book Appointment</a></li>
+      </ul>
+    </div>
+    <div class="fc">
+      <h4>Services</h4>
+      <ul>
+        <li><a onclick="go('services')">Oil Change</a></li>
+        <li><a onclick="go('services')">Engine Repairs</a></li>
+        <li><a onclick="go('services')">Panel Beating</a></li>
+        <li><a onclick="go('services')">Spray Painting</a></li>
+        <li><a onclick="go('services')">Log Book Service</a></li>
+        <li><a onclick="go('services')">Brakes & Suspension</a></li>
+      </ul>
+    </div>
+    <div class="fc">
+      <h4>Visit Us</h4>
+      <p class="info-txt">
+        📍 14 Woodville Road<br>Parramatta NSW 2150<br><br>
+        📞 (02) 8845 3920<br>
+        📧 hello@proauto.com.au<br><br>
+        Mon–Fri: 7:30am – 5:30pm<br>
+        Saturday: 8:00am – 2:00pm<br>
+        Sunday: Closed
+      </p>
+    </div>
+  </footer>
+  <div class="foot-bottom">
+    <p>© 2025 ProAuto Workshop Pty Ltd · ABN 45 678 123 900 · All rights reserved.</p>
+    <p>Licensed · Insured · <span>Australian Owned & Operated</span></p>
+  </div>
+
+
+  <script src="script.js"></script>
+</body>
+
+</html>
