@@ -250,11 +250,11 @@
    HOME — HERO
 ══════════════════════════ */
     .hero {
-      min-height: 100vh;
+     
       display: flex;
       flex-direction: column;
       justify-content: flex-end;
-      padding: 0 5vw 6rem;
+      padding: 130px 5vw 6rem;
       position: relative;
       overflow: hidden;
     }

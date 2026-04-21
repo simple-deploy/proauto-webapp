@@ -77,7 +77,7 @@
       };
 
       // Google Apps Script Web App URL
-      const scriptURL = 'https://script.google.com/macros/s/AKfycbwI0b_SmjUSUXbq8ei5bXKFg410-HeY7NOMmYm1VWWMHk6pZgerMG1lPkyrkCSfwG-m/exec';
+      const scriptURL = 'https://script.google.com/macros/s/AKfycbwWkCTO_wTklVpp3Sf_8wDcOz4q7yl2ZF4h4YKZeg00C3Q1vkITZtAEllamcRLPb9Vm/exec';
 
       fetch(scriptURL, {
         method: 'POST',
